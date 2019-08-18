@@ -8,3 +8,4 @@ The user is able to calculate and visualize the integral of at least three funct
 
 ## Case Analysis
 
+![](sdi-integration/wiki/images/Use_Case_Diagram.png)
