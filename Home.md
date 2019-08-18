@@ -1,6 +1,4 @@
 Welcome to the Wiki of this project.
-This project is not in active development as it was created in a project at the RWTH.
-Parts of the documentation have been translated and transferred to this Wiki.
 
 # Software Development Internship
 
@@ -12,3 +10,13 @@ As part of the software development internship of the Bachelor of Computational 
 - Sharon Michael Rouf-Chowdhury
 
 This project precedes the actual project of the institute. This is an integration software. More precisely, there are three functions and three integration methods to choose from. The resulting framework is able to integrate much more complex functions because the parameter p is treated as a string, any functions on the software side can be used. Assuming that the corresponding function is implemented and registered in the library.
+
+# Documentation
+
+This project is not in active development as it was created in a project at the RWTH.
+Parts of the documentation have been translated and transferred to this Wiki.
+
+* [Preamble](Preamble)
+* [Draft](Draft)
+* [Analysis](Analysis)
+* [User-Documentation](User-Documentation)
