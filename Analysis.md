@@ -8,7 +8,7 @@ The user is able to calculate and visualize the integral of at least three funct
 
 ## Use Case Diagram
 
-![use case diagram](../images/Use_Case_Diagram.jpg)
+![use case diagram](../wiki/images/Use_Case_Diagram.jpg)
 
 ## System requirements
 
